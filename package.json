@@ -1,0 +1,14 @@
+{
+  "name": "transfer-money-bot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:bot\"",
+    "dev:api": "cd apps/api && nodemon index.js",
+    "dev:bot": "cd apps/bot && nodemon index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "nodemon": "^3.1.0"
+  }
+}
